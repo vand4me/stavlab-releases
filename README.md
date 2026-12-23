@@ -2,14 +2,14 @@
 
 Appka na stavebnú fyziku a návrh rodinného domu. Beží lokálne na macOS, Windows a Linuxe a sama sa aktualizuje.
 
-## Stiahnuť StavLab 0.2.0
+## Stiahnuť StavLab 0.2.1
 
 | Systém | Súbor |
 |---|---|
-| macOS, čip Apple (M1 a novší) | [StavLab_0.2.0_aarch64.dmg](https://github.com/vand4me/stavlab-releases/releases/download/v0.2.0/StavLab_0.2.0_aarch64.dmg) |
-| macOS, Intel | [StavLab_0.2.0_x64.dmg](https://github.com/vand4me/stavlab-releases/releases/download/v0.2.0/StavLab_0.2.0_x64.dmg) |
-| Windows 10 a 11 | [StavLab_0.2.0_x64-setup.exe](https://github.com/vand4me/stavlab-releases/releases/download/v0.2.0/StavLab_0.2.0_x64-setup.exe) |
-| Linux | [StavLab_0.2.0_amd64.AppImage](https://github.com/vand4me/stavlab-releases/releases/download/v0.2.0/StavLab_0.2.0_amd64.AppImage) |
+| macOS, čip Apple (M1 a novší) | [StavLab_0.2.1_aarch64.dmg](https://github.com/vand4me/stavlab-releases/releases/download/v0.2.1/StavLab_0.2.1_aarch64.dmg) |
+| macOS, Intel | [StavLab_0.2.1_x64.dmg](https://github.com/vand4me/stavlab-releases/releases/download/v0.2.1/StavLab_0.2.1_x64.dmg) |
+| Windows 10 a 11 | [StavLab_0.2.1_x64-setup.exe](https://github.com/vand4me/stavlab-releases/releases/download/v0.2.1/StavLab_0.2.1_x64-setup.exe) |
+| Linux | [StavLab_0.2.1_amd64.AppImage](https://github.com/vand4me/stavlab-releases/releases/download/v0.2.1/StavLab_0.2.1_amd64.AppImage) |
 
 Ostatné súbory vo vydaní slúžia na automatické aktualizácie, netreba ich sťahovať.
 
